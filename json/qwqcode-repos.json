@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:52:23.388Z",
-  "total_stars": 4044,
+  "generated_at": "2026-12-05T22:31:01.707Z",
+  "total_stars": 4046,
   "total_stars_fmt": "4.0K",
   "total_repos": 26,
   "total_repos_fmt": "26",
@@ -14,21 +14,21 @@
       "language": "Go",
       "language_color": "#00ADD8",
       "stats": {
-        "stars": 2376,
+        "stars": 2378,
         "stars_fmt": "2.4K",
-        "forks": 211,
-        "forks_fmt": "211",
-        "watchers": 2376,
+        "forks": 212,
+        "forks_fmt": "212",
+        "watchers": 2378,
         "watchers_fmt": "2.4K",
-        "issues": 94,
-        "issues_fmt": "94",
-        "size": 14346,
-        "size_fmt": "14.3K"
+        "issues": 95,
+        "issues_fmt": "95",
+        "size": 14360,
+        "size_fmt": "14.4K"
       },
       "dates": {
         "created_at": "2018-10-02T09:53:12Z",
-        "updated_at": "2026-12-02T13:25:28Z",
-        "pushed_at": "2026-11-24T20:37:03Z"
+        "updated_at": "2026-12-05T15:10:26Z",
+        "pushed_at": "2026-12-05T18:46:01Z"
       },
       "is_fork": false,
       "is_archived": false,
@@ -59,30 +59,30 @@
         "docker": {
           "name": "artalk/artalk-go",
           "url": "https://hub.docker.com/r/artalk/artalk-go",
-          "pull_count": 769691,
-          "pull_count_fmt": "769.7K",
+          "pull_count": 770751,
+          "pull_count_fmt": "770.8K",
           "star_count": 4,
           "star_count_fmt": "4"
         },
         "npm": {
           "name": "artalk",
           "url": "https://www.npmjs.com/package/artalk",
-          "downloads_last_month": 23644,
-          "downloads_last_month_fmt": "23.6K",
-          "downloads_total": 117313,
-          "downloads_total_fmt": "117.3K",
+          "downloads_last_month": 25959,
+          "downloads_last_month_fmt": "26.0K",
+          "downloads_total": 119820,
+          "downloads_total_fmt": "119.8K",
           "first_published": "2018-10-06T13:58:35.065Z",
           "latest_version": "2.10.1"
         },
         "github_releases": {
           "url": "https://github.com/ArtalkJS/Artalk/releases",
-          "total_downloads": 19246,
-          "total_downloads_fmt": "19.2K",
+          "total_downloads": 19436,
+          "total_downloads_fmt": "19.4K",
           "latest_release": {
             "tag_name": "v2.10.1",
             "published_at": "2026-10-25T15:33:33Z",
-            "downloads": 812,
-            "downloads_fmt": "812"
+            "downloads": 818,
+            "downloads_fmt": "818"
           }
         }
       }
@@ -141,13 +141,13 @@
       "package_stats": {
         "github_releases": {
           "url": "https://github.com/qwqcode/SubRenamer/releases",
-          "total_downloads": 19521,
+          "total_downloads": 19537,
           "total_downloads_fmt": "19.5K",
           "latest_release": {
             "tag_name": "v2.4.0",
             "published_at": "2025-01-10T16:42:38Z",
-            "downloads": 9338,
-            "downloads_fmt": "9.3K"
+            "downloads": 9354,
+            "downloads_fmt": "9.4K"
           }
         }
       }
@@ -285,12 +285,12 @@
       "package_stats": {
         "github_releases": {
           "url": "https://github.com/qwqcode/ffsubsync-bin/releases",
-          "total_downloads": 3442,
+          "total_downloads": 3446,
           "total_downloads_fmt": "3.4K",
           "latest_release": {
             "tag_name": "v0.4.26",
             "published_at": "2024-11-18T14:19:07Z",
-            "downloads": 3442,
+            "downloads": 3446,
             "downloads_fmt": "3.4K"
           }
         }
@@ -833,13 +833,13 @@
         "watchers_fmt": "0",
         "issues": 1,
         "issues_fmt": "1",
-        "size": 2853,
+        "size": 2854,
         "size_fmt": "2.9K"
       },
       "dates": {
         "created_at": "2020-08-12T08:25:32Z",
         "updated_at": "2026-11-11T23:21:42Z",
-        "pushed_at": "2026-12-03T17:50:45Z"
+        "pushed_at": "2026-12-04T22:59:03Z"
       },
       "is_fork": false,
       "is_archived": false,

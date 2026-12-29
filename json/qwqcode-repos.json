@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:20:39.372Z",
-  "total_stars": 4067,
+  "generated_at": "2026-12-29T21:57:33.700Z",
+  "total_stars": 4068,
   "total_stars_fmt": "4.1K",
   "total_repos": 26,
   "total_repos_fmt": "26",
@@ -59,30 +59,30 @@
         "docker": {
           "name": "artalk/artalk-go",
           "url": "https://hub.docker.com/r/artalk/artalk-go",
-          "pull_count": 793153,
-          "pull_count_fmt": "793.2K",
+          "pull_count": 793737,
+          "pull_count_fmt": "793.7K",
           "star_count": 4,
           "star_count_fmt": "4"
         },
         "npm": {
           "name": "artalk",
           "url": "https://www.npmjs.com/package/artalk",
-          "downloads_last_month": 29749,
-          "downloads_last_month_fmt": "29.7K",
-          "downloads_total": 136979,
-          "downloads_total_fmt": "137.0K",
+          "downloads_last_month": 29803,
+          "downloads_last_month_fmt": "29.8K",
+          "downloads_total": 137426,
+          "downloads_total_fmt": "137.4K",
           "first_published": "2018-10-06T13:58:35.065Z",
           "latest_version": "2.11.0"
         },
         "github_releases": {
           "url": "https://github.com/ArtalkJS/Artalk/releases",
-          "total_downloads": 21261,
+          "total_downloads": 21327,
           "total_downloads_fmt": "21.3K",
           "latest_release": {
             "tag_name": "v2.11.0",
             "published_at": "2026-12-21T15:46:08Z",
-            "downloads": 235,
-            "downloads_fmt": "235"
+            "downloads": 293,
+            "downloads_fmt": "293"
           }
         }
       }
@@ -96,11 +96,11 @@
       "language": "C#",
       "language_color": "#178600",
       "stats": {
-        "stars": 1315,
+        "stars": 1316,
         "stars_fmt": "1.3K",
         "forks": 43,
         "forks_fmt": "43",
-        "watchers": 1315,
+        "watchers": 1316,
         "watchers_fmt": "1.3K",
         "issues": 18,
         "issues_fmt": "18",
@@ -109,7 +109,7 @@
       },
       "dates": {
         "created_at": "2019-06-23T19:10:12Z",
-        "updated_at": "2026-12-28T08:19:02Z",
+        "updated_at": "2026-12-29T05:17:41Z",
         "pushed_at": "2025-03-01T12:36:35Z"
       },
       "is_fork": false,
@@ -141,12 +141,12 @@
       "package_stats": {
         "github_releases": {
           "url": "https://github.com/qwqcode/SubRenamer/releases",
-          "total_downloads": 20154,
+          "total_downloads": 20170,
           "total_downloads_fmt": "20.2K",
           "latest_release": {
             "tag_name": "v2.4.0",
             "published_at": "2025-01-10T16:42:38Z",
-            "downloads": 9911,
+            "downloads": 9927,
             "downloads_fmt": "9.9K"
           }
         }
@@ -285,12 +285,12 @@
       "package_stats": {
         "github_releases": {
           "url": "https://github.com/qwqcode/ffsubsync-bin/releases",
-          "total_downloads": 3531,
+          "total_downloads": 3537,
           "total_downloads_fmt": "3.5K",
           "latest_release": {
             "tag_name": "v0.4.26",
             "published_at": "2024-11-18T14:19:07Z",
-            "downloads": 3531,
+            "downloads": 3537,
             "downloads_fmt": "3.5K"
           }
         }
@@ -833,13 +833,13 @@
         "watchers_fmt": "0",
         "issues": 1,
         "issues_fmt": "1",
-        "size": 2901,
+        "size": 2902,
         "size_fmt": "2.9K"
       },
       "dates": {
         "created_at": "2020-08-12T08:25:32Z",
         "updated_at": "2026-11-11T23:21:42Z",
-        "pushed_at": "2026-12-27T20:21:48Z"
+        "pushed_at": "2026-12-29T00:26:38Z"
       },
       "is_fork": false,
       "is_archived": false,
